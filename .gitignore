@@ -1,3 +1,6 @@
+# 收款码图片（绝对不要入库！只进编译产物 exe）
+sponsor/
+
 # 编译产物（用 build.cmd 重新生成，不入库）
 PingTool.exe
 PingTool.exe.config
@@ -5,6 +8,9 @@ PingTool.exe.config
 !test/fixtures/*.exe
 dist/
 *.zip
+
+# 版本/构建信息（编译时生成到资源里，不入库）
+src/BuildInfo.cs
 
 # 测试产物
 test/xval/

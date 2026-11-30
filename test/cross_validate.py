@@ -271,7 +271,8 @@ print('\n--- G. 交付物自检 ---')
 dist = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'dist'))
 exe = os.path.join(dist, 'PingTool.exe')
 check('dist/PingTool.exe 存在', os.path.exists(exe), '%d KB' % (os.path.getsize(exe) // 1024) if os.path.exists(exe) else '')
-check('体积仍然很小(<300KB)', os.path.getsize(exe) < 300 * 1024, '%d KB' % (os.path.getsize(exe) // 1024))
+check('体积仍然很小(<600KB)', os.path.getsize(exe) < 600 * 1024,
+      '%d KB（含内嵌的赞赏二维码）' % (os.path.getsize(exe) // 1024))
 # 干净目录运行
 clean = os.path.join(WORK, 'clean')
 os.makedirs(clean, exist_ok=True)

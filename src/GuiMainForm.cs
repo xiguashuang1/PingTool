@@ -694,6 +694,9 @@ namespace PingTool
             pageHelp.Controls.Add(boxHelp, 0, 0);
             tabs.TabPages.Add(MakeTabPage("使用说明", pageHelp));
 
+            // ===== 页签：赞赏（收款码在编译时嵌入，源码里不含图片）=====
+            tabs.TabPages.Add(SponsorTab.Create());
+
             // ---------- 第 6 行：状态栏（网卡选择 + 进度条）----------
             // 用 TableLayoutPanel 分配空间，避免控件互相遮挡
             var rowStatus = new TableLayoutPanel

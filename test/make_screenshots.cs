@@ -107,7 +107,17 @@ class MakeShots
         Shot(f5, Path.Combine(outDir, "05-网卡配置.png"));
         f5.Close();
 
-        // 6) 被动嗅探
+        // 6) 赞赏页
+        GuiMainForm f7 = new GuiMainForm();
+        f7.StartPosition = FormStartPosition.Manual;
+        f7.Location = new Point(0, 0);
+        f7.Show();
+        Select(FindTabs(f7), "赞赏");
+        Pump(900);
+        Shot(f7, Path.Combine(outDir, "07-赞赏.png"));
+        f7.Close();
+
+        // 7) 被动嗅探
         GuiMainForm f6 = new GuiMainForm();
         f6.StartPosition = FormStartPosition.Manual;
         f6.Location = new Point(0, 0);
