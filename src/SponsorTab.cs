@@ -24,7 +24,7 @@ namespace PingTool
         private const string ResBuildInfo = "PingTool.buildinfo";
 
         /// <summary>赞助说明文案</summary>
-        public const string Text = "如果这个工具帮到你了，欢迎扫码赞助支持我继续开发 ↓";
+        public const string Text = "1元也是爱，给您磕一个！";
 
         /// <summary>构造【赞赏】页签</summary>
         public static TabPage Create()
