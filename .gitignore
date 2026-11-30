@@ -1,0 +1,33 @@
+# 编译产物（用 build.cmd 重新生成，不入库）
+PingTool.exe
+PingTool.exe.config
+*.exe
+!test/fixtures/*.exe
+dist/
+*.zip
+
+# 测试产物
+test/xval/
+test/edge/
+test/ziptest/
+test/cleanroom/
+test/clean2/
+test/real_src.xlsx
+test/gui_export.csv
+test/*.tsv
+test/*.log
+
+# 编辑器 / 系统
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+desktop.ini
+
+# 系统垃圾
+Thumbs.db
+$RECYCLE.BIN/
+*.tmp

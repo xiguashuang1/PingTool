@@ -1,0 +1,17 @@
+* text=auto
+
+# Windows 专用的批处理与 C# 源码用 CRLF
+*.cmd  text eol=crlf
+*.cs   text eol=crlf
+*.config text eol=crlf
+
+# 脚本与文档用 LF
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.csv  text eol=lf
+
+# 二进制
+*.png  binary
+*.xlsx binary
+*.exe  binary

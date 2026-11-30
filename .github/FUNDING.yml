@@ -1,0 +1,26 @@
+# GitHub 官方赞助配置
+# 填好后，仓库右上角会自动出现 "Sponsor" 按钮。
+# 文档：https://docs.github.com/en/sponsors/receiving-sponsorships-for-your-work
+#
+# 可选值（同时只能启用一个平台）：
+#   github: 用户名            —— 绑定 GitHub Sponsors（面向国际用户）
+#   patreon: 用户名
+#   open_collective: 名称
+#   ko_fi: 用户名
+#   tidelift: 包名/npm包名
+#   community_bridge: 项目ID
+#   liberapay: 用户名
+#   buy_me_a_coffee: 用户名
+#   polar: 用户名
+#   issuehunt: 用户名
+#   lf_credit: 用户名
+#   thanks_dev: 用户名
+#   custom: ["https://..."]     —— 任意链接（爱发电、知识星球、自己的赞助页都用这个）
+#
+# 例：爱发电
+#   custom: ["https://afdian.com/a/你的爱发电主页"]
+#
+# 例：GitHub Sponsors
+#   github: 你的GitHub用户名
+
+custom: ["https://github.com/sponsors/你的GitHub用户名"]
